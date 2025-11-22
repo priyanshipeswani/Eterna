@@ -1,0 +1,1 @@
+{"version":3,"file":"orders.d.ts","sourceRoot":"","sources":["../../src/routes/orders.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,eAAe,EAAgC,MAAM,SAAS,CAAC;AAQxE,MAAM,WAAW,mBAAmB;IAClC,EAAE,EAAE,MAAM,CAAC;IACX,MAAM,EAAE,GAAG,CAAC;IACZ,OAAO,CAAC,EAAE,MAAM,CAAC;CAClB;AAID,eAAO,MAAM,WAAW,GAAU,SAAS,eAAe,kBAyLzD,CAAC;AA8FF,eAAO,MAAM,oBAAoB,GAAI,QAAQ,GAAG,SAgB/C,CAAC"}
